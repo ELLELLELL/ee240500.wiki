@@ -22,5 +22,5 @@ Django是一個開放原始碼的Web應用框架，由Python寫成。採用了MV
 * **Related parts of our lab**  
  從2.4以及這兩項Web框架我們可以知道本次LAB會需要使用到html檔案，並在之後的2.5中應用至加速計相關
     
-* **Questions about the topic or our lab**
+* **Questions about the topic or our lab**   
 因為是第一次作相關html的LAB，而且以往只知道html是跟網頁有關，所以不太明白為何html跟加速計有關
