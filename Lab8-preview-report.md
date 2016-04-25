@@ -5,11 +5,11 @@
    
 ### Introduce Linux device driver   
 * **Introduction**   
-
+Linux下的裝置有三種基本類型：字元裝置，塊裝置和網路介面。其驅動程式的撰寫必須符合核心所定義的＂架構＂，因為Linux驅動程式是和核心一起運行的，任何驅動程式設計錯誤，都可能導致kernel panic
 
 
 * **Related parts of our lab**   
-這次跟之後的LAB可能會要讓我們去利用Kermit去進行檔案傳輸，因此在這次LAB中先行熟悉。     
+這次的LAB是讓我們學習Linux device drivers的 structure  
    
    
 ### Introduce GPIO and I2C  
