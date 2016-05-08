@@ -13,10 +13,10 @@
     
 ### Introduce Compass sensors   
 * **Introduction**  
-    Compass sensors即羅盤感測器，這本次LAB中藉由磁場來判斷方向，甚至於是垂直的方向。
+    Compass sensors即羅盤感測器，在本次LAB中會藉由磁場來判斷南北方向，甚至於是垂直的方向。
    
 * **Related parts of our lab**   
-    在本次LAB中會藉由使用幾份code來驅動相應的硬體來實現羅盤感測器的功能。   
+    在本次LAB中會藉由使用數份code來驅動相應的硬體來實現羅盤感測器的功能。   
       
 * **Questions about the topic or our lab**
     經歷過上次LAB的經驗我已經知道本次LAB也會跟上次LAB一樣要做很久，但是懷抱著其實這實驗做著也滿有趣的希望，不知道這次大家能不能一起早點完成吃晚餐呢？
